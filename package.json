@@ -1,0 +1,13 @@
+{
+  "name": "@alassafi/skilltree",
+  "version": "0.1.0",
+  "description": "Sync your SkillTree — every skill you own, installed into Claude Code with one command. skilltree.altari.ai",
+  "bin": { "skilltree": "bin/skilltree.mjs" },
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "README.md"],
+  "keywords": ["claude", "claude-code", "skills", "ai", "skilltree", "altari"],
+  "author": "Altari (https://altari.ai)",
+  "homepage": "https://skilltree.altari.ai",
+  "license": "MIT"
+}
